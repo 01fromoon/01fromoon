@@ -5,8 +5,8 @@ I'm a hobbyist who enjoys software development and working in the field of cyber
 ## 🚀 About Me
 
 - 🔭 Currently working on AlwaysOnGuard (hacking tools).
-- 🌱 Technologies I'm learning: C++, HTML, PHP
-- 📫 Contact: [nullanooocs@gmail.com]
+- 🌱 Technologies I'm learning: C#, C++, HTML, PHP
+- 📫 Contact: [aydinbaris2007@gmail.com]
 - ⚡ Fun fact: Kali Linux.
 
 ## 🛠️ Technologies I Use
@@ -27,8 +27,8 @@ I'm a hobbyist who enjoys software development and working in the field of cyber
 - AlwaysOnGuard [Network Sniffer tool](https://github.com/01fromoon/alwaysonguard-sniffer)
 - AlwaysOnGuard [Minecraft Pentesting Tool](https://github.com/01fromoon/alwaysonguard-mctool)
 - AlwaysOnGuard [Phone Number Scanner](https://github.com/01fromoon/alwaysonguard-phonescanner)
-- Haycraft, [Next generation towny server](www.haycraft.net)
-- Groyt, [Next generation advanced multi-purpose Discord bot](https://discord.gg/T5jswCss)
+- Chicken Network, [Next generation minecraft server](www.chickennw.com)
+- Cyrix, [Next generation advanced multi-purpose Discord bot](https://cyrixbot.net)
 - Nifty, [open source, advanced discord bot](https://github.com/01fromoon/nifty-genel-bot)
 
 ## 🌐 Social Media
