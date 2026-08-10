@@ -27,9 +27,7 @@ I'm a hobbyist who enjoys software development and working in the field of cyber
 - AlwaysOnGuard [Network Sniffer tool](https://github.com/01fromoon/alwaysonguard-sniffer)
 - AlwaysOnGuard [Minecraft Pentesting Tool](https://github.com/01fromoon/alwaysonguard-mctool)
 - AlwaysOnGuard [Phone Number Scanner](https://github.com/01fromoon/alwaysonguard-phonescanner)
-- Chicken Network, [Next generation minecraft server](www.chickennw.com)
 - Cyrix, [Next generation advanced multi-purpose Discord bot](https://cyrixbot.net)
-- Nifty, [open source, advanced discord bot](https://github.com/01fromoon/nifty-genel-bot)
 
 ## 🌐 Social Media
 
