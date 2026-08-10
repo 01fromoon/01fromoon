@@ -5,7 +5,6 @@ I'm a hobbyist who enjoys software development and working in the field of cyber
 ## 🚀 About Me
 
 - 🔭 Currently working on AlwaysOnGuard (hacking tools).
-- 🌱 Technologies I'm learning: C#, C++, HTML, PHP
 - 📫 Contact: [aydinbaris2007@gmail.com]
 - ⚡ Fun fact: Kali Linux.
 
