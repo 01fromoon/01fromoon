@@ -26,6 +26,9 @@ I'm a hobbyist who enjoys software development and working in the field of cyber
 - AlwaysOnGuard [Network Sniffer tool](https://github.com/01fromoon/alwaysonguard-sniffer)
 - AlwaysOnGuard [Minecraft Pentesting Tool](https://github.com/01fromoon/alwaysonguard-mctool)
 - AlwaysOnGuard [Phone Number Scanner](https://github.com/01fromoon/alwaysonguard-phonescanner)
+- AstraUtils [Moderation Plugin](https://github.com/01fromoon/AstraUtils)
+- AstraRollBack [Inventory Rollback Plugin](https://github.com/01fromoon/AstraRollBack)
+- AstraDiscord [Discord sync Plugin](https://github.com/01fromoon/AstraDiscord)
 - Cyrix, [Next generation advanced multi-purpose Discord bot](https://cyrixbot.net)
 
 ## 🌐 Social Media
