@@ -85,9 +85,9 @@ Tools for server administration and community management.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=01fromoon&show_icons=true&theme=radical&hide_border=true" alt="01fromoon's GitHub statistics" width="480" />
+<img src="https://github-stats-extended.vercel.app/api?username=01fromoon&show_icons=true&theme=radical&hide_border=true" alt="01fromoon's GitHub statistics" width="480" />
 <br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=01fromoon&layout=compact&theme=radical&hide_border=true" alt="Most used languages in 01fromoon's public repositories" width="380" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=01fromoon&layout=compact&theme=radical&hide_border=true" alt="Most used languages in 01fromoon's public repositories" width="380" />
 
 </div>
 
