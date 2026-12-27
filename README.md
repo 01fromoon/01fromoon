@@ -65,13 +65,20 @@ Reach me  aydinbaris2007@gmail.com
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=01fromoon&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=a78bfa&icon_color=a78bfa&text_color=9ca3af">
-  <img src="https://github-readme-stats.vercel.app/api?username=01fromoon&show_icons=true&hide_border=true&count_private=true&bg_color=ffffff&title_color=6e56cf&icon_color=6e56cf&text_color=4b5563" alt="GitHub stats" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=01fromoon&theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=01fromoon&theme=github" alt="Profile summary" width="820">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=01fromoon&theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=01fromoon&theme=github" alt="Repos per language" height="200">
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=01fromoon&layout=compact&hide_border=true&bg_color=00000000&title_color=a78bfa&text_color=9ca3af">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=01fromoon&layout=compact&hide_border=true&bg_color=ffffff&title_color=6e56cf&text_color=4b5563" alt="Top languages" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=01fromoon&theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=01fromoon&theme=github" alt="Most-used languages" height="200">
 </picture>
 
 </div>
