@@ -1,102 +1,81 @@
 <div align="center">
 
-# Hey, I'm 01fromoon 👋
+# `01fromoon`
 
-### Software Development · Cybersecurity · Community Tools
+**Security tooling · Minecraft plugins · Discord bots**
 
-I build security tools, Minecraft plugins, and Discord bots.<br>
-A hobby driven by curiosity — and the satisfaction of making things work.
+<sub>Hobbyist developer who likes building things that actually work — and understanding why they break.</sub>
 
-[![GitHub](https://img.shields.io/badge/GitHub-01fromoon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/01fromoon)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aydinbaris2007@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-barisaydn666-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/barisaydn666/)
-[![Groyt](https://img.shields.io/badge/Discord_Bot-Groyt-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://groytbot.net)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a hobbyist developer with an interest in cybersecurity and building useful software. My projects range from network security utilities to tools that help gaming communities run smoothly.
-
-- 🔭 **Currently working on:** AlwaysOnGuard, my collection of security tools.
-- 🛠️ **What I build:** Discord bots, Minecraft plugins, and security utilities.
-- 🐉 **Outside the code:** Exploring Kali Linux.
-- 📬 **Get in touch:** [aydinbaris2007@gmail.com](mailto:aydinbaris2007@gmail.com)
-
-## 🧰 Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-### Frameworks
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-181717?style=flat-square&logo=flask&logoColor=white)
-![Sapphire](https://img.shields.io/badge/Sapphire-5865F2?style=flat-square&logo=discord&logoColor=white)
-
-### Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
-
-## 🚀 Featured Project
-
-### [Groyt — A Next-Generation Discord Bot](https://groytbot.net)
-
-An advanced, multipurpose Discord bot built for communities.
-
-[![Explore Groyt](https://img.shields.io/badge/Explore_Groyt-Visit_Website-8B5CF6?style=for-the-badge&logo=discord&logoColor=white)](https://groytbot.net)
-
-## 🛡️ AlwaysOnGuard
-
-A collection of cybersecurity tools for security research and authorized testing.
-
-| Project | Focus |
-| :--- | :--- |
-| [Multi Hacking Tool](https://github.com/01fromoon/alwaysonguard-multi-hacking) | An all-in-one collection of security tools |
-| [Network Scanner](https://github.com/01fromoon/alwaysonguard-network-scanner) | Network scanning |
-| [Network Sniffer](https://github.com/01fromoon/alwaysonguard-sniffer) | Network traffic inspection |
-| [Minecraft Pentesting Tool](https://github.com/01fromoon/alwaysonguard-mctool) | Minecraft server security testing |
-| [Phone Number Scanner](https://github.com/01fromoon/alwaysonguard-phonescanner) | Phone number information lookup |
-
-## ⛏️ Minecraft Plugins
-
-Tools for server administration and community management.
-
-| Project | Focus |
-| :--- | :--- |
-| [AstraUtils](https://github.com/01fromoon/AstraUtils) | Server moderation |
-| [AstraRollBack](https://github.com/01fromoon/AstraRollBack) | Inventory rollback |
-| [AstraDiscord](https://github.com/01fromoon/AstraDiscord) | Discord synchronization |
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=01fromoon&show_icons=true&theme=radical&hide_border=true" alt="01fromoon's GitHub statistics" width="480" />
 <br>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=01fromoon&layout=compact&theme=radical&hide_border=true" alt="Most used languages in 01fromoon's public repositories" width="380" />
+
+<a href="https://github.com/01fromoon"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://groytbot.net"><img src="https://img.shields.io/badge/Groyt-5865F2?style=flat&logo=discord&logoColor=white" alt="Groyt"></a>
+<a href="https://www.instagram.com/barisaydn666/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="mailto:aydinbaris2007@gmail.com"><img src="https://img.shields.io/badge/Email-6E56CF?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
----
+<br>
+
+## About
+
+I build cybersecurity utilities, Paper/Spigot plugins, and Discord bots — mostly for gaming communities and my own curiosity. I care about tools that are lightweight, readable, and do one thing well.
+
+```text
+Focus     Network & server security, community tooling
+Building  AlwaysOnGuard — a set of security research utilities
+Learning  Kali Linux, deeper systems & networking internals
+Reach me  aydinbaris2007@gmail.com
+```
+
+## Stack
+
+**Languages**&nbsp;&nbsp;
+`Python` · `JavaScript` · `Java` · `PHP` · `C++` · `Ruby`
+
+**Backend & Web**&nbsp;&nbsp;
+`Django` · `Flask` · `React` · `Sapphire`
+
+**Data**&nbsp;&nbsp;
+`MySQL` · `PostgreSQL` · `MongoDB`
+
+## Selected work
+
+**[Groyt](https://groytbot.net)** &nbsp;—&nbsp; Multipurpose Discord bot built for communities. *(flagship project)*
+
+### 🛡️ AlwaysOnGuard — security utilities
+
+| Project | What it does |
+| :-- | :-- |
+| [network-scanner](https://github.com/01fromoon/alwaysonguard-network-scanner) | Multithreaded port & host scanner with CSV reports |
+| [sniffer](https://github.com/01fromoon/alwaysonguard-sniffer) | Live packet inspection (Ethernet / IPv4 / TCP / UDP / ICMP) |
+| [mctool](https://github.com/01fromoon/alwaysonguard-mctool) | Minecraft server security & investigation toolkit |
+| [phonescanner](https://github.com/01fromoon/alwaysonguard-phonescanner) | Phone-number lookup with OSINT pivots |
+
+### ⛏️ Minecraft plugins
+
+| Project | What it does |
+| :-- | :-- |
+| [AstraUtils](https://github.com/01fromoon/AstraUtils) | Large-scale moderation & server-utility suite |
+| [AstraRollBack](https://github.com/01fromoon/AstraRollBack) | Player inventory backups & restore |
+| [AstraDiscord](https://github.com/01fromoon/AstraDiscord) | Minecraft ⇄ Discord account & chat sync |
+
+## Stats
 
 <div align="center">
 
-**Have a project in mind? Let's talk.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=01fromoon&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=a78bfa&icon_color=a78bfa&text_color=9ca3af">
+  <img src="https://github-readme-stats.vercel.app/api?username=01fromoon&show_icons=true&hide_border=true&count_private=true&bg_color=ffffff&title_color=6e56cf&icon_color=6e56cf&text_color=4b5563" alt="GitHub stats" height="165">
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=01fromoon&layout=compact&hide_border=true&bg_color=00000000&title_color=a78bfa&text_color=9ca3af">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=01fromoon&layout=compact&hide_border=true&bg_color=ffffff&title_color=6e56cf&text_color=4b5563" alt="Top languages" height="165">
+</picture>
 
-[Email](mailto:aydinbaris2007@gmail.com) · [Instagram](https://www.instagram.com/barisaydn666/) · [GitHub](https://github.com/01fromoon)
+</div>
 
+<div align="center">
+<sub>Open to collaboration — feel free to reach out.</sub>
 </div>
